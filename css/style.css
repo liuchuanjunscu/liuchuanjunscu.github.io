@@ -328,7 +328,23 @@ ul, ol { list-style: none; }
   font-weight: 700;
   font-family: var(--font-serif);
   border: 3px solid var(--color-bg-soft);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: border-color .25s, box-shadow .25s;
 }
+.member-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+  transition: transform .35s ease;
+}
+.member-card:hover .member-avatar {
+  border-color: var(--color-primary-light);
+  box-shadow: var(--shadow-md);
+}
+.member-card:hover .member-avatar img { transform: scale(1.06); }
 .member-card h3 { font-size: 18px; color: var(--color-text); margin-bottom: 4px; }
 .member-role {
   display: inline-block;
