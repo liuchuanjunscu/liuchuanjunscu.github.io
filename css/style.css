@@ -538,6 +538,7 @@ a.member-avatar:focus-visible {
   display: inline-block;
 }
 .pub-link:hover { text-decoration: underline; }
+.pub-link + .pub-link { margin-left: 16px; }
 
 /* ---------- 新闻列表 ---------- */
 .news-item {
